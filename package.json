@@ -1,0 +1,38 @@
+{
+  "name": "dynamic-web-crawler",
+  "version": "1.0.0",
+  "description": "Advanced web scraper for dynamic pages with scroll loading, cookie bypass, and company data extraction",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "scrape": "node src/cli.js",
+    "example": "node examples/scrape-companies.js",
+    "test": "node --test tests/"
+  },
+  "keywords": [
+    "web-scraper",
+    "crawler",
+    "puppeteer",
+    "dynamic-content",
+    "infinite-scroll"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "commander": "^11.1.0",
+    "csv-writer": "^1.6.0",
+    "puppeteer": "^21.6.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "user-agents": "^1.1.193"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
